@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Time-Travel Photo Booth",
+  "description": "A photo booth application that uses AI to place your face into historical scenes, edit the results with text prompts, and analyze your photos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
